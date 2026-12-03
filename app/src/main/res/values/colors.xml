@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Stitch Modern Tropical Editorial Palette -->
+    <color name="sand">#FFF8F1</color>
+    <color name="ocean">#00253E</color>
+    <color name="teal">#006A63</color>
+    <color name="accent_green">#278C83</color>
+    <color name="primary_container">#173B57</color>
+    <color name="primary_fixed">#CDE5FF</color>
+
+    <color name="secondary_container">#96F3E8</color>
+    <color name="on_secondary_container">#007169</color>
+    <color name="tertiary_container">#2A3D28</color>
+    <color name="tertiary_fixed">#D1E9CB</color>
+
+    <color name="surface">#FFF8F1</color>
+    <color name="surface_container_lowest">#FFFFFF</color>
+    <color name="surface_container_low">#FCF2E4</color>
+    <color name="surface_container">#F6EDDF</color>
+    <color name="surface_container_high">#F0E7D9</color>
+    <color name="surface_container_highest">#EAE1D4</color>
+
+    <color name="text_primary">#1F1B13</color>
+    <color name="text_secondary">#42474D</color>
+    <color name="outline_color">#73777E</color>
+    <color name="outline_variant">#C2C7CE</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="error">#BA1A1A</color>
+    <color name="transparent">#00000000</color>
+</resources>
